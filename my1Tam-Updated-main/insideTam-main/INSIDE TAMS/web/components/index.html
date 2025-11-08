@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1nside T4ms</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Arimo:ital,wght@0,400..700;1,400..700&family=Bebas+Neue&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="Title">
+            <h1>1nside T4ms</h1>
+        </div>
+
+        <nav>
+            <a href="academics.html">Academics</a>
+            <a href="certificate.html">Certificate</a>
+            <a href="teachers.html">Teachers</a>
+            <a href="about-us.html">About us</a>
+        </nav>
+        <div class="NavBar">
+            <span id="menu-toggle">☰</span> 
+        </div>
+        <div class="NavContainer">
+        <a href="#" id="Close" style="align-self: flex-end; font-size: 20px;">&times;</a> 
+        
+        <a href="/">Home</a>
+        <a href="/blog.html">Blog</a>
+
+        <a href="academics.html" id="Close">Academics</a>
+        <a href="certificate.html" id="Close">Certificate</a>
+        <a href="teachers.html" id="Close">Teachers</a>
+        <a href="about-us.html" id="Close">About us</a>
+        </div>
+    </header>
+
+    <section>
+        <div class="Middle">
+            <div class="title">
+                <h1>Journey Through Our Events <br> A School Documentation</h1>
+            </div>
+
+            <div class="banner-feu">
+                <div class="imageExAMPLE" id="slider">
+                    <div class="slide slide1">
+                        <img src="./Untitled design.png" alt="Slide 1" />
+                    </div>
+                    <div class="slide slide2">
+                        <img src="./PICTURE 2.png" alt="Slide 2" />
+                    </div>
+                    <div class="slide slide3">
+                        <img src="./IMG_1524.JPG" alt="Slide 3" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottomNavBAR">
+            <div class="courses-links">
+                <a href="#">FEU</a>
+                <a href="#">NSTP <i class="fas fa-caret-down"></i></a>
+                <a href="#">PURPOSIVE <i class="fas fa-caret-down"></i></a>
+                <a href="#">EVENTS <i class="fas fa-caret-down"></i></a>
+                <a href="#">FEU JOURNEY <i class="fas fa-caret-down"></i></a>
+            </div>
+
+            <div class="search">
+    <i class="fas fa-search"></i>
+    <div id="subjectDropdown" class="subject-dropdown-container">
+        <div class="member-list">
+            <div class="member-card" data-member="1">
+                <img src="./images/member1.jpg" alt="Member 1">
+                <h5>Manuel Ryan Habijan</h5>
+            </div>
+            <div class="member-card" data-member="2">
+                <img src="567230843_1336335731316314_2947143437086468317_n.png" alt="Member 2">
+                <h5>Nhiel John Piza</h5>
+            </div>
+            <div class="member-card" data-member="3">
+                <img src="./images/member3.jpg" alt="Member 3">
+                <h5>Arvin Lei Garcelis</h5>
+            </div>
+            <div class="member-card" data-member="4">
+                <img src="cdd4c769-69b4-4d8a-bc1d-3886dd591616.jpg" alt="Member 4">
+                <h5>Arnie Keisha Baloloy</h5>
+            </div>
+        </div>
+
+        <!-- Documentation container (appears after clicking a member) -->
+        <div id="documentationContainer" class="documentation-container">
+            <div class="doc-header">
+                <h3 id="docTitle"></h3>
+                <button id="closeDoc" class="close-doc">Close</button>
+            </div>
+            <div class="doc-slider">
+                <button class="slider-btn prev-btn">◀</button>
+                <div class="slide-track" id="slideTrack"></div>
+                <button class="slider-btn next-btn">▶</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    </section>
+
+    <main>
+        <div class="Fp">
+            <div class="titleFp">
+                <div class="highlight">FEU Roosevelt</div>
+                <div class="textNext">Moments That Matter: A Documentation of FEU Roosevelt Events (School Year 2025–2026)</div>
+            </div>
+        </div>
+
+        <div class="featured-news-containeer">
+            <div class="news-griid">
+                <a href="#" class="large-feature-poost">
+                    <img src="./IMG_1473.JPG" alt="Fashionable Woman" />
+                    <div class="large-feature-overlaay">
+                        <span class="category-laabellee">Sinag Tamaraw</span>
+                        <h3>Sinag Tamaraw Concert At Feu Roosvelt Cainta</h3>
+                        <div class="large-feature-meetaa">
+                            <span><i class="fa-solid fa-user"></i> Arvin Garcelis</span>
+                            <span><i class="fa-solid fa-calendar-days"></i> Oct 10, 2025 </span>
+                        </div>
+                    </div>
+                </a>
+
+                <div class="right-column-stackk">
+                    <a href="#" class="medium-poost-caard">
+                        <img src="IMG_4226.png" alt="Strasbourg Hotel" />
+                        <div class="medium-overlaay">
+                            <span class="category-laabellee">Sinag Sports</span>
+                            <h4>Different sports played at the Sinag Sports in Feu Roosevelt Cainta</h4>
+                        </div>
+                    </a>
+
+                    <div class="small-posts-griid">
+                        <a href="#" class="small-poost-caard">
+                            <img src="IMG_20250930_094123 (1).jpg" alt="Fashion Photography" />
+                            <div class="small-overlaay">
+                                <span class="category-laabellee music">Web tester</span>
+                                <h4>Testing the Website of our Seniors</h4>
+                            </div>
+                        </a>
+
+                        <a href="#" class="small-poost-caard">
+                            <img src="./IMG_1522.JPG" alt="Beard Man Grooming" />
+                            <div class="small-overlaay">
+                                <span class="category-laabellee style">NSTP</span>
+                                <h4>NSTP Events</h4>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="containerr">
+            <div class="header">
+                <h1>Trending Stories</h1>
+                <div class="navigation">
+                    <button class="arrow-btn" id="prevBtn" aria-label="Previous">&leftarrow;</button>
+                    <button class="arrow-btn" id="nextBtn" aria-label="Next">&rightarrow;</button>
+                </div>
+            </div>
+
+            <div class="stories-grid" id="storiesGrid">
+                <div class="story-card">
+                    <div class="image-wrapper">
+                        <img src="Media (4-4).jpg" alt="Woman in smoke">
+                        <span class="category politics">Fundamentals of Programming</span>
+                    </div>
+                    <h3 class="story-title">ALAGAD: CONQUEST OF PHILIPPINES MYTHICAL CREATURES</h3>
+                    <p class="story-meta">by Ryan Habijan<span class="date">2025</span></p>
+                </div>
+
+                <div class="story-card">
+                    <div class="image-wrapper">
+                        <img src="Media (4).jpg" alt="Person with tech device">
+                        <span class="category technology">Feu-r Journey</span>
+                    </div>
+                    <h3 class="story-title">Mental Health Seminar</h3>
+                    <p class="story-meta">by Arnie Keisha<span class="date">Oct 10, 2025</span></p>
+                </div>
+
+                <div class="story-card">
+                    <div class="image-wrapper">
+                        <img src="https://picsum.photos/seed/beauty/300/200" alt="Model posing">
+                        <span class="category beauty">Nstp Events</span>
+                    </div>
+                    <h3 class="story-title">The Events of NSTSP (proposal)</h3>
+                    <p class="story-meta">by Nhiel John Piza <span class="date">Oct 19, 2025</span></p>
+                </div>
+
+                <div class="story-card">
+                    <div class="image-wrapper">
+                        <img src="./received_1307764084386486.jpeg" alt="White fox in snow">
+                        <span class="category travel">Web Tester</span>
+                    </div>
+                    <h3 class="story-title">Testing Website at 4th Year College</h3>
+                    <p class="story-meta">by Ryan Habijan<span class="date">Sep 14, 2025</span></p>
+                </div>
+
+                <div class="story-card">
+                    <div class="image-wrapper">
+                        <img src="566507709_822813210239706_1050776816039832594_n.jpg" alt="Debate preparation">
+                        <span class="category travel">Purposive Communication</span>
+                    </div>
+                    <h3 class="story-title">Preparation for the Purposive Communication debate</h3>
+                    <p class="story-meta">by Arnie Keisha <span class="date">May 10, 2023</span></p>
+                </div>
+
+                <div class="story-card">
+                    <div class="image-wrapper">
+                        <img src="553704927_1327106408361140_8403981231235202940_n.jpg" alt="Circuit board close up">
+                        <span class="category technology">Movement Competency</span>
+                    </div>
+                    <h3 class="story-title">Practice for the Movement Competency Finals</h3>
+                    <p class="story-meta">by Arnie Keisha <span class="date">July 15, 2023</span></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="latest-posts-containeer">
+            <div class="posts-headeer">
+                <h2>Latest Posts</h2>
+                <a href="#" class="view-all-btneen">View All</a>
+            </div>
+
+            <div class="posts-conteent">
+                <a href="#" class="feature-poost">
+                    <img src="Nhiel badminton.png" alt="Well designed and well printed only for you and the audience." />
+                    <div class="feature-overlaay">
+                        <span class="feature-caategory">SINAG SPORTS</span>
+                        <h3>Nhiel John Piza: 1'st runner up at the men's badminton in Sinag Sports 2025</h3>
+                        <div class="feature-meeta">
+                            <span><i class="fa-solid fa-user"></i> by Wilson</span>
+                            <span><i class="fa-solid fa-calendar-days"></i> March 26, 2022</span>
+                            <span><i class="fa-solid fa-comment-dots"></i> 95 Comments</span>
+                        </div>
+                    </div>
+                </a>
+
+                <div class="sidebaar-posts">
+                    <a href="#" class="small-post-caard">
+                        <div class="small-post-imaage">
+                            <img src="Box 4 (2).png" alt="Remontados" />
+                        </div>
+                        <div class="small-post-conteent">
+                            <span class="category-laabel travel">SPORTS</span>
+                            <h4>Remontados as a over all champion on the recent sinag sports 2025</h4>
+                        </div>
+                    </a>
+
+                    <a href="#" class="small-post-caard">
+                        <div class="small-post-imaage">
+                            <img src="Women's Basketball.png" alt="T'Boli: Women's Basketball" />
+                        </div>
+                        <div class="small-post-conteent">
+                            <span class="category-laabel design">SPORTS</span>
+                            <h4>T'Boli won the over all champion at the women's basketball</h4>
+                        </div>
+                    </a>
+
+                    <a href="#" class="small-post-caard">
+                        <div class="small-post-imaage">
+                            <img src="Lola Amor.png" alt="Lifestyle Post Image" />
+                        </div>
+                        <div class="small-post-conteent">
+                            <span class="category-laabel lifestyle">SINAG TAMARAW</span>
+                            <h4>Lola Amor plating at the Sinag Tamaraw 2025</h4>
+                        </div>
+                    </a>
+
+                    <a href="#" class="small-post-caard">
+                        <div class="small-post-imaage">
+                            <img src="Media (8-1).jpg" alt="Fashion Post Image" />
+                        </div>
+                        <div class="small-post-conteent">
+                            <span class="category-laabel fashion">SPONSOR</span>
+                            <h4>Gardenia, Pocari Sweat, and many more brands sponsored the Sinag Sports 2025</h4>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="ad-banneer">
+                <img src="https://picsum.photos/1200/120?grayscale&blur=2" alt="Advertisement Background" />
+                <div class="ad-banneer-conteent">
+                    <span class="sale-text">SALE 30% OFF</span>
+                    <img src="https://i.imgur.com/k2Hw37u.png" alt="Headphones" style="width: 200px; height: auto; object-fit: contain;" />
+                    <span class="sale-text">SHOP NOW</span>
+                    <span class="ad-tag">ADS 920x180</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="trending-video-containeer">
+            <div class="video-wraperr">
+                <p class="headeer-tiitlee">Trending Video</p>
+
+                <div class="video-conteent">
+                    <div class="feature-video-wraperr">
+                        <div class="video-plaayeer">
+                            <img src="https://youtu.be/U4XFsJFflZk?si=G25UZRdKuUoJ5q_N" alt="Featured Video Thumbnail" />
+                            <i class="fa-solid fa-play-circle play-icoon"></i>
+                        </div>
+
+                        <div class="video-tiitlee">
+                            <h3>Mobile's new un-carrier identity less orbit f-bombs more 5G network under sign</h3>
+                        </div>
+
+                        <div class="video-meeta">
+                            <span><i class="fa-solid fa-user"></i> by Jon Deo</span>
+                            <span><i class="fa-solid fa-calendar-days"></i> March 26, 2022</span>
+                        </div>
+                    </div>
+
+                    <div class="video-playliistt">
+                        <a href="#" class="playlist-iteem">
+                            <div class="iteem-thumbnaiil">
+                                <img src="https://picsum.photos/seed/blue-tech/100/100" alt="Playlist Thumbnail" />
+                                <i class="fa-solid fa-play thumbnaiil-play-icoon"></i>
+                            </div>
+                            <div class="iteem-conteent">
+                                <span class="iteem-caategory" style="color: #0099ff;">TECHNOLOGY</span>
+                                <p class="iteem-tiitlee">Blue and white round soft light rgb sgs</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="playlist-iteem">
+                            <div class="iteem-thumbnaiil">
+                                <img src="https://picsum.photos/seed/green-glasses/100/100" alt="Playlist Thumbnail" />
+                                <i class="fa-solid fa-play thumbnaiil-play-icoon"></i>
+                            </div>
+                            <div class="iteem-conteent">
+                                <span class="iteem-caategory" style="color: #C71585;">FASHION</span>
+                                <p class="iteem-tiitlee">Green leaf glasses and headphones ghale</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="playlist-iteem">
+                            <div class="iteem-thumbnaiil">
+                                <img src="https://picsum.photos/seed/candy/100/100" alt="Playlist Thumbnail" />
+                                <i class="fa-solid fa-play thumbnaiil-play-icoon"></i>
+                            </div>
+                            <div class="iteem-conteent">
+                                <span class="iteem-caategory" style="color: #4C994C;">LIFE STYLE</span>
+                                <p class="iteem-tiitlee">Candy is very much in the nerves in skin</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="playlist-iteem">
+                            <div class="iteem-thumbnaiil">
+                                <img src="https://picsum.photos/seed/swimming/100/100" alt="Playlist Thumbnail" />
+                                <i class="fa-solid fa-play thumbnaiil-play-icoon"></i>
+                            </div>
+                            <div class="iteem-conteent">
+                                <span class="iteem-caategory" style="color: #4C994C;">LIFE STYLE</span>
+                                <p class="iteem-tiitlee">Polemology and crocs team new pool style</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="playlist-iteem">
+                            <div class="iteem-thumbnaiil">
+                                <img src="https://picsum.photos/seed/travel-soul/100/100" alt="Playlist Thumbnail" />
+                                <i class="fa-solid fa-play thumbnaiil-play-icoon"></i>
+                            </div>
+                            <div class="iteem-conteent">
+                                <span class="iteem-caategory" style="color: #4169E1;">TRAVEL</span>
+                                <p class="iteem-tiitlee">My whole mind travels alone with her soul</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="playlist-iteem">
+                            <div class="iteem-thumbnaiil">
+                                <img src="https://picsum.photos/seed/music-studio/100/100" alt="Playlist Thumbnail" />
+                                <i class="fa-solid fa-play thumbnaiil-play-icoon"></i>
+                            </div>
+                            <div class="iteem-conteent">
+                                <span class="iteem-caategory" style="color: #FFA500;">MUSIC</span>
+                                <p class="iteem-tiitlee">How to produce music with analog gear</p>
+                            </div>
+                        </a>
+
+                        <a href="#" class="playlist-iteem">
+                            <div class="iteem-thumbnaiil">
+                                <img src="https://picsum.photos/seed/robot/100/100" alt="Playlist Thumbnail" />
+                                <i class="fa-solid fa-play thumbnaiil-play-icoon"></i>
+                            </div>
+                            <div class="iteem-conteent">
+                                <span class="iteem-caategory" style="color: #0099ff;">TECHNOLOGY</span>
+                                <p class="iteem-tiitlee">Future of AI: The rise of conscious robots</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div> 
+
+        <div class="container xr">
+    <div class="main-content">
+        <div class="main-posts">
+            <h2 class="section-title">About Us</h2>
+
+            <div class="feature-post-list">
+                <div class="feature-post-item member-profile"
+                    data-name="Manuel Ryan Habijan"
+                    data-skills="HTML, CSS, JavaScript (Frontend), GSAP, UI/UX Design"
+                    data-contribution="Lead Frontend Development, Design System Implementation, Animations.">
+                    <div class="post-image-wrapper">
+                        <img src="https://placehold.co/400x300/3498db/ffffff?text=SKYDIVING" alt="Skydivers in freefall">
+                    </div>
+                    <div class="post-content">
+                        <span class="category-tag tag-travel">DEVELOPER</span>
+                        <h3 class="post-title">
+                            <a href="#">Manuel Ryan Habijan</a>
+                        </h3>
+                        <p class="post-excerpt">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-post-item member-profile"
+                    data-name="Nhiel John Piza"
+                    data-skills="JavaScript (Backend Logic), Node.js, Database Management, System Integration"
+                    data-contribution="Backend Logic Implementation, Data Structure Design, System Testing.">
+                    <div class="post-image-wrapper">
+                        <img src="567230843_1336335731316314_2947143437086468317_n.png" alt="Heineken metaverse joke">
+                    </div>
+                    <div class="post-content">
+                        <span class="category-tag tag-technology">DEVELOPER</span>
+                        <h3 class="post-title">
+                            <a href="#">Nhiel John Piza</a>
+                        </h3>
+                        <p class="post-excerpt">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-post-item member-profile"
+                    data-name="Arvin Lei Garcelis"
+                    data-skills="Content Strategy, Documentation, Copywriting, Presentation"
+                    data-contribution="Primary Content Creation (Articles/Documentation), Presentation Lead.">
+                    <div class="post-image-wrapper">
+                        <img src="https://placehold.co/400x300/34495e/ffffff?text=SMOKING+FACTORY" alt="Industrial pollution">
+                    </div>
+                    <div class="post-content">
+                        <span class="category-tag tag-environment">DESIGNER</span>
+                        <h3 class="post-title">
+                            <a href="#">Arvin Lei Garcelis</a>
+                        </h3>
+                        <p class="post-excerpt">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-post-item member-profile"
+                    data-name="Arnie Keisha Baloloy"
+                    data-skills="Quality Assurance (QA), Project Management, Graphic Design, Debugging"
+                    data-contribution="Quality Assurance and Testing, Project Timeline Management, Graphic Asset Creation.">
+                    <div class="post-image-wrapper">
+                        <img src="cdd4c769-69b4-4d8a-bc1d-3886dd591616.jpg" alt="Sea diving position">
+                    </div>
+                    <div class="post-content">
+                        <span class="category-tag tag-adventure">DESIGNER</span>
+                        <h3 class="post-title">
+                            <a href="#">Arnie Keisha Baloloy</a>
+                        </h3>
+                        <p class="post-excerpt">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+                <!-- <div class="sidebar-wrapper">
+                    <h2 class="section-title">Categories</h2>
+                    <div class="categories-grid">
+                        <div class="category-card">
+                            <img src="https://placehold.co/300x300/00bcd4/ffffff?text=Travel" alt="Travel">
+                            <div class="category-info">
+                                <span class="category-count">10</span>
+                                <span class="category-name">Travel</span>
+                            </div>
+                        </div>
+                        <div class="category-card">
+                            <img src="https://placehold.co/300x300/9c27b0/ffffff?text=Tech" alt="Technology">
+                            <div class="category-info">
+                                <span class="category-count">19</span>
+                                <span class="category-name">Technology</span>
+                            </div>
+                        </div>
+                        <div class="category-card">
+                            <img src="https://placehold.co/300x300/ff9800/ffffff?text=Food" alt="Food">
+                            <div class="category-info">
+                                <span class="category-count">15</span>
+                                <span class="category-name">Food</span>
+                            </div>
+                        </div>
+                        <div class="category-card">
+                            <img src="https://placehold.co/300x300/e91e63/ffffff?text=Fashion" alt="Fashion">
+                            <div class="category-info">
+                                <span class="category-count">20</span>
+                                <span class="category-name">Fashion</span>
+                            </div>
+                        </div>
+                        <div class="category-card">
+                            <img src="https://placehold.co/300x300/4caf50/ffffff?text=Lifestyle" alt="Lifestyle">
+                            <div class="category-info">
+                                <span class="category-count">22</span>
+                                <span class="category-name">Lifestyle</span>
+                            </div>
+                        </div>
+                        <div class="category-card">
+                            <img src="https://placehold.co/300x300/2196f3/ffffff?text=Adventure" alt="Adventure">
+                            <div class="category-info">
+                                <span class="category-count">18</span>
+                                <span class="category-name">Adventure</span>
+                            </div>
+                        </div>
+                    </div> -->
+
+                        <div class="title-overview-container">
+                <div class="section-header-with-logo">
+                    <img src="./LOGO__2_-removebg-preview.png" alt="1nside T4ms Logo" class="title-logo">
+                    <h2 class="section-title">1nside T4ms: Our Vision</h2>
+                </div>
+                
+                <div class="expandable-content" id="tamsOverviewContent">
+                    <div class="overview-content">
+                        <p class="description-text">“1nside my T4ms” embodies the unity and identity of our group as students of FEU Roosevelt. The number “1” in 1nside symbolizes being one team that erflects our collaboration, solidarity, and shared goals throughout our first year. The number “4” in T4ms represents the four members of the group that contributes unique strengths and perspectives toward our collective growth. The term “Tams” stands for Tamaraws, signifying our green and glod pride and belonging as part of the FEU community. Altogether, “1nside my T4ms” captures the essence of our bond as one team of Tamaraws. This website serves as a documentation of our meaningful moments, experiences, and achievements during our first year in FEU Roosevelt.</p>
+                        <p class="description-text logo-meaning">Out logo represents the fusion of technology and teamwork. Its design elements reflect the innovative and connected nature of BSIT students, emphasizing our creativity and logical thinking as future IT professionals. The integration of the numbers “1” and “4” within the logo highligths both our individualtiy and our collaboration as one team. Altogether, “1nside my T4ms” and its logo illustrate our identity as one team of Tamaraws growing together through shared experiences and technological learning.</p>
+                    </div>
+                    <button id="toggleOverviewBtn" class="toggle-btn" onclick="toggleOverview()">Read More</button>
+            </div>
+        </div>
+
+
+                    <h2 class="section-title">Follow Us</h2>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footeer-containeer">
+        <div class="footeer-wraperr">
+            <div class="footeer-topleen">
+                <div class="footeer-colleen">
+                    <div class="logoo-containeer">
+                        <span class="iconn"></span>
+                        <span>LOREM</span>
+                    </div>
+                    <p class="about-teext">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua
+                    </p>
+                    <p class="colleen-tiitlee" style="margin-bottom: 10px;">Follow us</p>
+                    <div class="social-linkss">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- <div class="footeer-colleen">
+                    <p class="colleen-tiitlee">Quick links</p>
+                    <div class="link-liistt">
+                        <a href="#">Browse Library</a>
+                        <a href="#">TV News</a>
+                        <a href="#">Music News</a>
+                        <a href="#">News & Blog</a>
+                        <a href="#">Video</a>
+                        <a href="#">Advertise</a>
+                    </div>
+                </div> -->
+
+                <div class="footeer-colleen">
+                    <p class="colleen-tiitlee">Newsletter</p>
+                    <p class="newsletter-teext">
+                        Subscribe to our mailing list to get the new updates!
+                    </p>
+                    <div class="email-formm">
+                        <input type="email" placeholder="Enter Your Email">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footeer-bottomm">
+                <div class="footeer-bottomm-conteent">
+                    <span>© 2025 All Copyright Reserved. Developed by Nhiel&Ryan</span>
+                    <div class="legal-linkss">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms & Conditions</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="searchOverlay" class="search-overlay">
+        <div class="search-box-container">
+            <span id="closeSearchBtn" class="close-search">&times;</span>
+            <input type="text" placeholder="Start typing to search..." id="searchInput">
+        </div>
+    </div>
+        <div id="memberModalOverlay" class="member-modal-overlay">
+        <div class="member-modal-content">
+            <span id="closeMemberModal" class="close-member-modal">&times;</span>
+            <h2 id="modalName" class="modal-name"></h2>
+            <div class="modal-details-grid">
+                <div class="modal-section contribution-section">
+                    <h3>Contribution</h3>
+                    <p id="modalContribution" class="modal-text"></p>
+                </div>
+                <div class="modal-section skills-section">
+                    <h3>Skills</h3>
+                    <ul id="modalSkills" class="skills-list"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../function/index.js"></script>
+    <script src="../animation/indexx.js"></script>
+    <script src="../function/readMore.js"></script>
+</body>
+</html>
